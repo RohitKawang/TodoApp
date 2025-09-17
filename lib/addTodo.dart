@@ -7,7 +7,7 @@ class AddTodo extends StatefulWidget {
 }
 
 class _AddTodoState extends State<AddTodo> {
-  // One list of maps instead of two separate lists
+  
   List<Map<String, String>> tasks = [];
 
   @override
@@ -55,7 +55,7 @@ class _AddTodoState extends State<AddTodo> {
                   ),
                 ),
 
-                // List of todo cards
+
                 for (int i = 0; i < tasks.length; i++) ...{
                   TodoCard(
                     title: tasks[i]["title"]!,
